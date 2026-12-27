@@ -1,5 +1,7 @@
 # Magistry MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-magistry-io-mcp-69186840/badge.svg)](https://www.tensorblock.co/mcp/servers/github-magistry-io-mcp-69186840)
+
 Magistry is the operating system your business runs on: every channel, ad, order and customer conversation in one live data layer, with agents doing the daily work across marketing, sales, service and operations, under your control. It serves online stores and any other business, from single brands to agencies with many workspaces. Its remote MCP server lets Claude, ChatGPT, Gemini, Cursor or any MCP client read and run that business: ads on 16+ networks, shopping feeds, catalog, orders, customer service, reviews, disputes, finance and the Marketing Brain.
 
 This repository holds no server code. It holds the public manifests and install snippets for the hosted server.
